@@ -346,7 +346,7 @@ if(typeof module!=='undefined'&&module.exports)module.exports=AllocationModel;
       [t('Extra cost of the rules','تكلفة تطبيق الشروط'),(p.total-r.basic.total)/100],[]);
     for(const x of r.outages)items.push([t('Without ','بدون ')+name(x.j),x.plan?x.plan.total/100:reason(x),x.plan?split(x.plan):'']);
     items.push([],[t('Planning only. Verify eligibility, price basis and permission to split before approval.','للتخطيط فقط. تحقّق من الأهلية وأساس الأسعار وجواز التجزئة قبل الاعتماد.')],
-      [t('Method','طريقة الحساب'),'https://alghas2h-creator.github.io/ss-sphere/'+(ar?'ar/':'')+'allocation/#method'],
+      [t('Method','طريقة الحساب'),'https://ss-sphere.com/'+(ar?'ar/':'')+'allocation/#method'],
       [t('Evidence reference','مرجع الأدلة'),''],[t('Reviewer and date','المراجع والتاريخ'),'']);
     return items;
   }

@@ -40,7 +40,7 @@
 .story8 .advisor .intro{grid-column:span 6;width:100%;padding-block:64px}
 .story8 .advisor h1 span+br+span{color:var(--teal)}
 .story8 .portrait{grid-column:7/13;align-self:stretch;display:grid;position:relative;isolation:isolate;overflow:hidden;min-height:490px;place-items:center}
-.story8 .disc{position:absolute;bottom:3%;width:86%;aspect-ratio:1;z-index:-1;border:1px solid var(--line);border-radius:50%;box-shadow:0 0 0 21px var(--mist),0 0 0 22px var(--line),0 0 0 43px var(--mist),0 0 0 44px var(--line);background:var(--navy) url('/ss-sphere/assets/riyadh.webp') center right/cover}
+.story8 .disc{position:absolute;bottom:3%;width:86%;aspect-ratio:1;z-index:-1;border:1px solid var(--line);border-radius:50%;box-shadow:0 0 0 21px var(--mist),0 0 0 22px var(--line),0 0 0 43px var(--mist),0 0 0 44px var(--line);background:var(--navy) url('/assets/riyadh.webp') center right/cover}
 .story8 .portrait img{position:absolute;height:92%;width:auto;bottom:0;max-width:100%;object-fit:contain;object-position:center bottom}
 .story8 .portrait figcaption{position:absolute;color:white;background:var(--navy);bottom:12px;padding:2px 9px;font-size:.75rem;border-radius:4px}
 .story8 h2{font-size:2.25rem;line-height:1.2;letter-spacing:-.036em;margin-top:16px}

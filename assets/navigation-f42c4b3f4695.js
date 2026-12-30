@@ -35,13 +35,13 @@
         if(typeof title!=='string'||typeof text!=='string'||!Array.isArray(aliases)||
            !aliases.every(v=>typeof v==='string')||
            (archive&&(!Array.isArray(archive)||archive.length!==3)))throw new Error('Missing fields');
-        return {href:'/ss-sphere'+href,group,label,title,text,aliases,kind,archive,description:''};
+        return {href,group,label,title,text,aliases,kind,archive,description:''};
       });
   }
   function rank(index,parts) {
     if(!parts.length) {
       const quick=['decision/','ai/','audit/','templates/','roadmap/','insights/','hub/','contact/'];
-      return quick.map(path=>index.find(r=>r.href===t('/ss-sphere/','/ss-sphere/ar/')+path)).filter(Boolean);
+      return quick.map(path=>index.find(r=>r.href===t('/','/ar/')+path)).filter(Boolean);
     }
     const phrase=' '+parts.join(' ')+' ', rows=[];
     const needsCalculation=parts.some(k=>/^(?:calculators?|حاسبه|حاسبات)$/.test(k));
@@ -142,7 +142,7 @@
     ['about/', ['CV','executive CV','executive profile','السيرة الذاتية','الملف التنفيذي']],
     ['portfolio/', ['portfolio','leadership portfolio','ملف الإنجازات','محفظة الإنجازات']]
   ]){
-    for(const query of queries)destinations.set(words(query).join(' '),t('/ss-sphere/','/ss-sphere/ar/')+path);
+    for(const query of queries)destinations.set(words(query).join(' '),t('/','/ar/')+path);
   }
   const localQueries=new Set(['local content','Saudi local content','المحتوى المحلي','المحتوى المحلي السعودي'].map(q=>words(q).join(' ')));
   function render() {
@@ -151,7 +151,7 @@
     const query=parts.join(' '), destination=destinations.get(query);
     if(destination){
       const priority=[destination];
-      if(localQueries.has(query))priority.push(t('/ss-sphere/','/ss-sphere/ar/')+'dashboard/#local');
+      if(localQueries.has(query))priority.push(t('/','/ar/')+'dashboard/#local');
       const matches=priority.map(href=>index.find(r=>r.href===href)).filter(Boolean);
       rows=[...matches,...rows.filter(r=>!priority.includes(r.href))];
     }
@@ -209,7 +209,7 @@
     pending=(async()=>{
       const stop=new AbortController(), timer=setTimeout(()=>stop.abort(),12000);
       try{
-        const res=await fetch(t('/ss-sphere/assets/v/finder-en-2a92c3d6a9e4fd054750.json','/ss-sphere/assets/v/finder-ar-fd718aacfc304a91dd2e.json'),{
+        const res=await fetch(t('/assets/v/finder-en-2a92c3d6a9e4fd054750.json','/assets/v/finder-ar-fd718aacfc304a91dd2e.json'),{
           credentials:'same-origin',mode:'same-origin',referrerPolicy:'no-referrer',
           redirect:'error',signal:stop.signal
         });
@@ -738,7 +738,7 @@
   const ar = document.documentElement.lang === 'ar';
   const t = (en, arabic) => ar ? arabic : en;
   const number = n => n.toLocaleString(ar ? 'ar-SA-u-nu-arab' : 'en');
-  const prefix = '/ss-sphere' + (ar ? '/ar' : '');
+  const prefix = ar ? '/ar' : '';
   const key = 'ss-sphere.saved.v1';
   const label = opener.getAttribute('aria-label') || t('Saved items','المحفوظات');
   const total = document.getElementById('saved-total');
@@ -881,7 +881,7 @@
       archive.querySelectorAll('article[data-source]:not([hidden]) h2 a').forEach(a=>{
         const u=new URL(a.href);
         if (u.origin!==location.origin) return;
-        const path=u.pathname.replace(/^\/ss-sphere\/(?:ar\/)?/,'/');
+        const path=u.pathname.replace(/^\/ar\//,'/');
         if (path.startsWith('/library/')) pin(a.closest('article'),path,title(a));
       });
     }
@@ -969,7 +969,7 @@
   async function localize() {
     if (indexed || !saved.size) return;
     try {
-      const res=await fetch('/ss-sphere/assets/finder-'+(ar?'ar':'en')+'.json',{credentials:'same-origin',referrerPolicy:'no-referrer',mode:'same-origin',redirect:'error'});
+      const res=await fetch('/assets/finder-'+(ar?'ar':'en')+'.json',{credentials:'same-origin',referrerPolicy:'no-referrer',mode:'same-origin',redirect:'error'});
       if(!res.ok)return;
       for(const [url,,name] of await res.json()) {
         const path=url.replace(/^\/ar\//,'/');
@@ -1036,7 +1036,7 @@
     if (!host) continue;
     const add = () => {
       const script = document.createElement('script');
-      script.src = '/ss-sphere/assets/' + file + '.js';
+      script.src = '/assets/' + file + '.js';
       document.head.appendChild(script);
     };
     if (!('IntersectionObserver' in window)) { add(); continue; }

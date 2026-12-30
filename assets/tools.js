@@ -448,7 +448,7 @@
     const output=txt('div','output');output.id='st-output';output.tabIndex=-1;
     output.setAttribute('role','status');output.setAttribute('aria-live','polite');output.setAttribute('aria-atomic','true');
     const contact=txt('a','contact',tr('Discuss a decision','ناقش قرارك معي'));
-    contact.href=root.getAttribute(arabic?'data-contact-ar':'data-contact-en')||(arabic?'/ss-sphere/ar/contact/':'/ss-sphere/contact/');
+    contact.href=root.getAttribute(arabic?'data-contact-ar':'data-contact-en')||(arabic?'/ar/contact/':'/contact/');
     contact.rel='noreferrer';
     const exports=txt('div');
     exports.className='ss-export';

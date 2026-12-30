@@ -1,11 +1,11 @@
-@font-face{font-family:DM;src:url('/ss-sphere/assets/identity/Sphere-Latin-Regular-v1.woff2') format('woff2');font-display:swap}
-@font-face{font-family:DM;src:url('/ss-sphere/assets/identity/Sphere-Latin-Bold-v1.woff2') format('woff2');font-display:swap;font-weight:700}
-@font-face{font-family:NA;src:url('/ss-sphere/assets/identity/Sphere-Arabic-Regular-v1.woff2') format('woff2');font-display:swap}
-@font-face{font-family:NA;src:url('/ss-sphere/assets/identity/Sphere-Arabic-Bold-v1.woff2') format('woff2');font-display:swap;font-weight:700}
+@font-face{font-family:DM;src:url('/assets/identity/Sphere-Latin-Regular-v1.woff2') format('woff2');font-display:swap}
+@font-face{font-family:DM;src:url('/assets/identity/Sphere-Latin-Bold-v1.woff2') format('woff2');font-display:swap;font-weight:700}
+@font-face{font-family:NA;src:url('/assets/identity/Sphere-Arabic-Regular-v1.woff2') format('woff2');font-display:swap}
+@font-face{font-family:NA;src:url('/assets/identity/Sphere-Arabic-Bold-v1.woff2') format('woff2');font-display:swap;font-weight:700}
 *{box-sizing:border-box}
 body{margin:0;min-height:100vh;min-height:100svh;background:#eef8f8;color:#062849;font:1.06rem/1.62 DM,Arial,sans-serif;display:grid;place-items:center;padding:clamp(1.35rem,5vw,4.2rem) 5vw}
 body{position:relative;isolation:isolate}
-body::before{position:absolute;z-index:-1;content:'';inset:0;background:linear-gradient(#faffffff 0%,#f4fbfbf7 44%,#e8f8f8e6 calc(100% - min(23vh,14rem)),#a8e7ef24 100%),url('/ss-sphere/assets/harbor-sm.webp') center bottom/cover no-repeat}
+body::before{position:absolute;z-index:-1;content:'';inset:0;background:linear-gradient(#faffffff 0%,#f4fbfbf7 44%,#e8f8f8e6 calc(100% - min(23vh,14rem)),#a8e7ef24 100%),url('/assets/harbor-sm.webp') center bottom/cover no-repeat}
 main{width:min(100%,58rem);text-align:center;padding-bottom:6vh}
 img{width:clamp(11rem,32vw,17rem);height:auto;max-width:100%;display:block;margin-inline:auto}
 .code{display:flex;align-items:center;gap:1rem;max-width:19rem;margin:clamp(1.2rem,4vh,2.5rem) auto;color:#006154;font-weight:700;letter-spacing:.14em}
@@ -31,6 +31,6 @@ a:focus-visible{outline:3px solid #07569b;outline-offset:3px}
  .primary{margin-bottom:.1rem}
 }
 @media(max-width:46em),(max-height:38em){
- body::before{background-image:linear-gradient(#faffff 0%,#eefafafa 38%,#e8f8f8eb calc(100% - 5rem),#a8e7ef20),url('/ss-sphere/assets/harbor-sm.webp')}
+ body::before{background-image:linear-gradient(#faffff 0%,#eefafafa 38%,#e8f8f8eb calc(100% - 5rem),#a8e7ef20),url('/assets/harbor-sm.webp')}
 }
 @media(forced-colors:active){.primary{border:1px solid}}

@@ -77,7 +77,7 @@ if(window.Sphere){
     if (task.id === 'job-negotiation') instructions.push(t('Wait for my reply before producing the deliverable.','انتظر ردي قبل إعداد المخرج المطلوب.'));
     return [...instructions, lang + ' ' + tool, rules].join('\n\n');
   };
-  const prefix = '/ss-sphere' + (ar ? '/ar' : '');
+  const prefix = ar ? '/ar' : '';
   const more = {
     'job-clauses':['/practice/#clauses', t('Check both clauses','قارن البندين')],
     'job-audit':['/audit/#payment', t('Reconcile the payment','طابق الدفعة')],

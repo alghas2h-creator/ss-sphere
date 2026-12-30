@@ -232,7 +232,7 @@ if(typeof module!=='undefined'&&module.exports)module.exports=createQuotePair;
       '<p id="ssd-pair-intro">'+T('Started from two quote rows. Check the source terms and eligibility before using the totals.','بدأت المقارنة من صفّي عرضين. راجع الشروط الأصلية والأهلية قبل الاعتماد على الإجماليات.')+'</p>':'';
   }
   function pairIntro(){
-    const verify=ar?'/ss-sphere/ar/verify/':'/ss-sphere/verify/';
+    const verify=ar?'/ar/verify/':'/verify/';
     return '<div class="ss-pair-file">'+
       (importedPair?'<div class="ss-pair-original"><strong>'+T('Original quote values','القيم الأصلية للعرضين')+'</strong>'+pairContents(importedPair)+'</div>':'')+
       '<p>'+T('Use comparison inputs from the quote checker. Review the two offers here before applying them.',
@@ -457,7 +457,7 @@ function reconcileChecks(d,model,settledLabel){
     const act=(id,label,kind='')=>'<button type="button" class="ss-action '+kind+'" id="ssd-'+id+'">'+label+'</button>';
     const summary=(id,title,inner)=>'<details id="ssd-'+id+'" '+(open.includes('ssd-'+id)?'open':'')+'><summary>'+title+'</summary>'+inner+'</details>';
     const label=T('Total cost of ownership','التكلفة الإجمالية للملكية');
-    const contact=(ar?host.dataset.contactAr:host.dataset.contactEn)||T('/ss-sphere/contact/?topic=advisory','/ss-sphere/ar/contact/?topic=advisory');
+    const contact=(ar?host.dataset.contactAr:host.dataset.contactEn)||T('/contact/?topic=advisory','/ar/contact/?topic=advisory');
     host.innerHTML='<div class="ss-box"><div class="ss-desk">'+
       '<div class="ss-head"><div><p class="ss-kicker">'+T('Offer comparison','مقارنة العروض')+'</p><h2>'+label+'</h2></div><button type="button" class="ss-action" id="ssd-lang" lang="'+(ar?'en':'ar')+'">'+T('العربية','English')+'</button></div>'+
       '<p>'+T('Your figures stay in this tab. Enter zero for included delivery. Check eligibility before downloading.','تبقى بياناتك في هذه الصفحة. أدخل صفرًا إذا شمل السعر التوصيل، وتحقّق من الأهلية قبل التنزيل.')+'</p>'+

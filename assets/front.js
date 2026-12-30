@@ -35,13 +35,13 @@
         if(typeof title!=='string'||typeof text!=='string'||!Array.isArray(aliases)||
            !aliases.every(v=>typeof v==='string')||
            (archive&&(!Array.isArray(archive)||archive.length!==3)))throw new Error('Missing fields');
-        return {href:'/ss-sphere'+href,group,label,title,text,aliases,kind,archive,description:''};
+        return {href,group,label,title,text,aliases,kind,archive,description:''};
       });
   }
   function rank(index,parts) {
     if(!parts.length) {
       const quick=['decision/','ai/','audit/','templates/','roadmap/','insights/','hub/','contact/'];
-      return quick.map(path=>index.find(r=>r.href===t('/ss-sphere/','/ss-sphere/ar/')+path)).filter(Boolean);
+      return quick.map(path=>index.find(r=>r.href===t('/','/ar/')+path)).filter(Boolean);
     }
     const phrase=' '+parts.join(' ')+' ', rows=[];
     const needsCalculation=parts.some(k=>/^(?:calculators?|حاسبه|حاسبات)$/.test(k));
@@ -142,7 +142,7 @@
     ['about/', ['CV','executive CV','executive profile','السيرة الذاتية','الملف التنفيذي']],
     ['portfolio/', ['portfolio','leadership portfolio','ملف الإنجازات','محفظة الإنجازات']]
   ]){
-    for(const query of queries)destinations.set(words(query).join(' '),t('/ss-sphere/','/ss-sphere/ar/')+path);
+    for(const query of queries)destinations.set(words(query).join(' '),t('/','/ar/')+path);
   }
   const localQueries=new Set(['local content','Saudi local content','المحتوى المحلي','المحتوى المحلي السعودي'].map(q=>words(q).join(' ')));
   function render() {
@@ -151,7 +151,7 @@
     const query=parts.join(' '), destination=destinations.get(query);
     if(destination){
       const priority=[destination];
-      if(localQueries.has(query))priority.push(t('/ss-sphere/','/ss-sphere/ar/')+'dashboard/#local');
+      if(localQueries.has(query))priority.push(t('/','/ar/')+'dashboard/#local');
       const matches=priority.map(href=>index.find(r=>r.href===href)).filter(Boolean);
       rows=[...matches,...rows.filter(r=>!priority.includes(r.href))];
     }
@@ -209,7 +209,7 @@
     pending=(async()=>{
       const stop=new AbortController(), timer=setTimeout(()=>stop.abort(),12000);
       try{
-        const res=await fetch(t('/ss-sphere/assets/v/finder-en-2a92c3d6a9e4fd054750.json','/ss-sphere/assets/v/finder-ar-fd718aacfc304a91dd2e.json'),{
+        const res=await fetch(t('/assets/v/finder-en-2a92c3d6a9e4fd054750.json','/assets/v/finder-ar-fd718aacfc304a91dd2e.json'),{
           credentials:'same-origin',mode:'same-origin',referrerPolicy:'no-referrer',
           redirect:'error',signal:stop.signal
         });

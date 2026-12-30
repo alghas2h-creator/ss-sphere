@@ -173,7 +173,7 @@ if(typeof module!=='undefined'&&module.exports)module.exports=CalendarDay;
     fitArea();
     for (const k of fields) $(k).value = val(i, k);
     readDate();
-    $('template').setAttribute('href', (ar ? '/ss-sphere/ar/' : '/ss-sphere/') + 'workbooks/#' + rows[i].dataset.form);
+    $('template').setAttribute('href', (ar ? '/ar/' : '/') + 'workbooks/#' + rows[i].dataset.form);
     rows.forEach((row,j)=>row.classList.toggle('rm-selected',i===j));
     delta();
   }

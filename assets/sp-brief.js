@@ -143,7 +143,7 @@ function briefDocument(m,ar){
   const root=document.querySelector('.sp-brief');
   if(!root)return;
   const B=BriefModel, S=window.Sphere, ar=document.documentElement.lang==='ar';
-  const t=(en,arabic)=>ar?arabic:en, prefix=t('/ss-sphere/','/ss-sphere/ar/');
+  const t=(en,arabic)=>ar?arabic:en, prefix=t('/','/ar/');
   const integer=new Intl.NumberFormat(t('en-US','ar-SA-u-nu-arab'),{useGrouping:false});
   const n=v=>integer.format(v), join=items=>items.join(t(', ','، '));
   const el=k=>root.querySelector('#br-'+k);

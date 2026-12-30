@@ -40,7 +40,7 @@
       const query = back.toString();
       saveState(query);
       switches.forEach(link => setParams(link, query));
-      document.querySelectorAll('a[href="/ss-sphere/library/"],a[href="/ss-sphere/ar/library/"]').forEach(link => setParams(link, query));
+      document.querySelectorAll('a[href="/library/"],a[href="/ar/library/"]').forEach(link => setParams(link, query));
     }
     return;
   }
@@ -129,7 +129,7 @@
     reading=true;
     const stop=new AbortController(),timer=setTimeout(()=>stop.abort(),10000);
     try{
-      const response=await fetch(t('/ss-sphere/assets/v/archive-text-5d873dab6b5278b187dc.json','/ss-sphere/assets/v/archive-text-5d873dab6b5278b187dc.json'),{
+      const response=await fetch(t('/assets/v/archive-text-5d873dab6b5278b187dc.json','/assets/v/archive-text-5d873dab6b5278b187dc.json'),{
         mode:'same-origin',credentials:'same-origin',referrerPolicy:'no-referrer',
         redirect:'error',signal:stop.signal
       });

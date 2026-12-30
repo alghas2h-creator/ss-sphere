@@ -61,7 +61,7 @@
 
   async function change(link) {
     const language=document.documentElement.lang==='ar'?'en':'ar';
-    const path=(language==='ar'?'/ss-sphere/ar/':'/ss-sphere/')+route+'/';
+    const path=(language==='ar'?'/ar/':'/')+route+'/';
     const request=new AbortController();
     pending=request;
     const deadline=setTimeout(()=>request.abort(),12000);

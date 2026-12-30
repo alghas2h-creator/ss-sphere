@@ -6,7 +6,7 @@
   const ar = document.documentElement.lang === 'ar';
   const t = (en, arabic) => ar ? arabic : en;
   const number = n => n.toLocaleString(ar ? 'ar-SA-u-nu-arab' : 'en');
-  const prefix = '/ss-sphere' + (ar ? '/ar' : '');
+  const prefix = ar ? '/ar' : '';
   const key = 'ss-sphere.saved.v1';
   const label = opener.getAttribute('aria-label') || t('Saved items','المحفوظات');
   const total = document.getElementById('saved-total');
@@ -149,7 +149,7 @@
       archive.querySelectorAll('article[data-source]:not([hidden]) h2 a').forEach(a=>{
         const u=new URL(a.href);
         if (u.origin!==location.origin) return;
-        const path=u.pathname.replace(/^\/ss-sphere\/(?:ar\/)?/,'/');
+        const path=u.pathname.replace(/^\/ar\//,'/');
         if (path.startsWith('/library/')) pin(a.closest('article'),path,title(a));
       });
     }
@@ -237,7 +237,7 @@
   async function localize() {
     if (indexed || !saved.size) return;
     try {
-      const res=await fetch('/ss-sphere/assets/finder-'+(ar?'ar':'en')+'.json',{credentials:'same-origin',referrerPolicy:'no-referrer',mode:'same-origin',redirect:'error'});
+      const res=await fetch('/assets/finder-'+(ar?'ar':'en')+'.json',{credentials:'same-origin',referrerPolicy:'no-referrer',mode:'same-origin',redirect:'error'});
       if(!res.ok)return;
       for(const [url,,name] of await res.json()) {
         const path=url.replace(/^\/ar\//,'/');

@@ -72,7 +72,7 @@
   function render(){
     const key=id+(pos?'-'+items[pos]:'');
     const label=pos?t('Page ','صفحة ')+fmt(+items[pos]):t('Cover','الغلاف');
-    view.src='/ss-sphere/assets/editions/'+key+'.webp';view.alt=$('title7').textContent+' · '+label;
+    view.src='/assets/editions/'+key+'.webp';view.alt=$('title7').textContent+' · '+label;
     $('number7').textContent=label;
     $('caption7').textContent=label+' · '+(notes[key]||opener.closest('article').querySelector('.by7').textContent);
     $('next7').hidden=$('prev7').hidden=items.length<2;
