@@ -1,0 +1,50 @@
+#main .sp-guide{max-width:69rem;margin-inline:auto;padding:clamp(1rem,4vw,3.3rem) max(1rem,3vw) 3.8rem;line-height:1.65;color:#143446;font-size:1.095rem;overflow-wrap:anywhere}
+#main .sp-guide:lang(ar){line-height:1.94}
+.sp-guide :is(p,h2,h3,dl,dd,ol){margin:0}
+#main .sp-guide a,.guide-tie{color:#00665d;font-weight:700;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
+#main .sp-guide a:hover,.guide-tie:hover{text-decoration-thickness:2px}
+#main .sp-guide h2{font-size:clamp(1.55rem,3vw,2.38rem);line-height:1.28;margin-block:0 1rem;letter-spacing:normal}
+#main .sp-guide h2:lang(ar){line-height:1.55}
+.sp-guide section{scroll-margin-top:6rem}
+#main .sp-guide h3{font-size:1.27rem;line-height:1.5;letter-spacing:normal}
+.sp-intro,.sp-steps,.sp-end,.sp-memo{max-width:49rem;margin-inline:auto}
+.sp-intro p{font-size:clamp(1.18rem,2vw,1.37rem);line-height:1.67}
+.sp-intro nav {display:flex;flex-wrap:wrap;gap:.3rem 1.6rem;font-size:1rem;margin-top:1rem}
+.sp-intro nav a {display:flex;align-items:center;min-height:44px}
+.sp-model{margin-block:2rem 3.25rem;border:1px solid #bcd9d4;border-radius:1.5rem;background:#f1f8f5;overflow:hidden}
+.sp-lead,.sp-fields,.sp-out,.sp-note{padding:clamp(1.125rem,3vw,2.25rem)}
+.sp-lead p:first-child{font-size:.95rem;font-weight:700;color:#09635c;margin-bottom:.55rem}
+.sp-test:not([hidden]){display:grid;grid-template-columns:1.2fr 1fr}
+.sp-fields{background:white}
+#sp-rule,.sp-note{font-size:1rem;color:#365365}
+#sp-rule{margin:.4rem 0 1.15rem}
+.sp-grid{display:grid;gap:.9rem 1.2rem;grid-template-columns:repeat(2,minmax(0,1fr))}
+.sp-grid label{display:flex;flex-direction:column;justify-content:end;gap:.3rem;font-size:.94rem;font-weight:700;line-height:1.55}
+.sp-grid input{box-sizing:border-box;color:#092f42;border:1px solid #68898c;background:#fff;width:100%;min-width:0;padding:.6rem .7rem;border-radius:.5rem;min-height:46px;font:inherit;font-size:1.1rem;font-variant-numeric:tabular-nums}
+.sp-grid [aria-invalid=true]{border-color:#ae2c18;box-shadow:0 0 0 1px #ae2c18}
+#sp-err{color:#96260c;font-size:1rem}
+#sp-err:not(:empty){padding-block-start:.8rem}
+#sp-reset{border:1.5px solid #06645f;color:#005e54;font:inherit;font-weight:700;font-size:1rem;background:#fff;border-radius:.55rem;cursor:pointer;padding:.5rem 1rem;min-height:44px;margin-top:1rem}
+#sp-reset:hover{background:#e7f6f2}
+.sp-out{background:#092f42;color:white;text-align:center}
+#main .sp-out h3,#sp-parts{color:#e3faf4}
+.sp-ring{display:grid;place-items:center;margin:.5rem 0}
+.sp-ring>*{grid-area:1/1}
+.sp-ring b{font-size:1.52rem;color:#cbf685}
+.sp-out dl{margin-top:1rem;border-top:1px solid #42707c}
+.sp-out dl>div{display:flex;flex-wrap:wrap;align-items:center;gap:.2rem .6rem;justify-content:space-between;font-size:1rem;padding:.55rem 0;border-bottom:1px solid #42707c}
+.sp-out dd{font-weight:700;font-variant-numeric:tabular-nums}
+#sp-net{font-size:1.32rem;font-weight:700;line-height:1.6;color:#c8f580;padding-top:.9rem}
+#sp-net[data-sign="loss"]{color:#ffcf9c}
+#main .sp-steps ol{list-style:none;padding:0;counter-reset:sp-step}
+.sp-steps li{display:flex;counter-increment:sp-step;gap:clamp(.8rem,2vw,1.4rem);padding-block:1.4rem;border-top:1px solid #c4dad8;align-items:start}
+.sp-steps li:before{content:counter(sp-step,decimal-leading-zero);flex:none;display:grid;place-items:center;background:#def3e8;font-weight:bold;color:#06635d;width:2.65rem;height:2.65rem;border-radius:50%}
+.sp-steps p{margin-block:.35rem .6rem}
+.sp-steps a{font-size:1rem}
+.sp-memo{padding:clamp(1rem,3vw,2.25rem);background:#eef6f9;border-inline-start:.32rem solid #0c7271;border-radius:.4rem 1rem;margin-block:2.2rem}
+.sp-memo p{margin-bottom:1rem}
+.sp-end p{font-size:1rem;margin-block:1rem}
+@media (max-width:760px){.sp-test:not([hidden]){grid-template-columns:minmax(0,1fr)}.sp-intro nav{display:grid;gap:0}.sp-steps li:before{width:2rem;height:2rem;font-size:.9rem}}
+@media(max-width:370px){.sp-grid{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){#sp-arc{transition:stroke-dasharray .26s ease-out}}
+@media print{.sp-test:not([hidden]){display:block}.sp-out,.sp-out *{color:#142b3a!important;background:white}.sp-steps li,.sp-memo,.sp-out{break-inside:avoid}#sp-reset,.sp-intro nav{display:none}}

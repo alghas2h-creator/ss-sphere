@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://ss-sphere.com/</loc></url>
-<url><loc>https://ss-sphere.com/ar/</loc></url>
+<url><loc>https://ss-sphere.com/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://ss-sphere.com/ar/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://ss-sphere.com/toolkit/</loc></url>
 <url><loc>https://ss-sphere.com/ar/toolkit/</loc></url>
 <url><loc>https://ss-sphere.com/templates/</loc></url>
@@ -20,8 +20,8 @@
 <url><loc>https://ss-sphere.com/ar/guides/continuity/</loc></url>
 <url><loc>https://ss-sphere.com/renewal-memo/</loc></url>
 <url><loc>https://ss-sphere.com/ar/renewal-memo/</loc></url>
-<url><loc>https://ss-sphere.com/about/</loc></url>
-<url><loc>https://ss-sphere.com/ar/about/</loc></url>
+<url><loc>https://ss-sphere.com/about/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://ss-sphere.com/ar/about/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://ss-sphere.com/advisory/</loc></url>
 <url><loc>https://ss-sphere.com/ar/advisory/</loc></url>
 <url><loc>https://ss-sphere.com/speaking/</loc></url>
@@ -44,8 +44,8 @@
 <url><loc>https://ss-sphere.com/ar/privacy/</loc></url>
 <url><loc>https://ss-sphere.com/accessibility/</loc></url>
 <url><loc>https://ss-sphere.com/ar/accessibility/</loc></url>
-<url><loc>https://ss-sphere.com/services/consulting/</loc></url>
-<url><loc>https://ss-sphere.com/ar/services/consulting/</loc></url>
+<url><loc>https://ss-sphere.com/services/consulting/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://ss-sphere.com/ar/services/consulting/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://ss-sphere.com/services/training/</loc></url>
 <url><loc>https://ss-sphere.com/ar/services/training/</loc></url>
 <url><loc>https://ss-sphere.com/services/recruitment/</loc></url>
@@ -66,8 +66,8 @@
 <url><loc>https://ss-sphere.com/ar/highlights/</loc></url>
 <url><loc>https://ss-sphere.com/academy/</loc></url>
 <url><loc>https://ss-sphere.com/ar/academy/</loc></url>
-<url><loc>https://ss-sphere.com/assessment/</loc></url>
-<url><loc>https://ss-sphere.com/ar/assessment/</loc></url>
+<url><loc>https://ss-sphere.com/assessment/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://ss-sphere.com/ar/assessment/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://ss-sphere.com/hub/</loc></url>
 <url><loc>https://ss-sphere.com/ar/hub/</loc></url>
 <url><loc>https://ss-sphere.com/calculators/</loc></url>
@@ -121,14 +121,14 @@
 <url><loc>https://ss-sphere.com/excellence/</loc></url>
 <url><loc>https://ss-sphere.com/ar/excellence/</loc></url>
 <url><loc>https://ss-sphere.com/fieldnotes/</loc></url>
-<url><loc>https://ss-sphere.com/portfolio/</loc></url>
+<url><loc>https://ss-sphere.com/portfolio/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://ss-sphere.com/procurement-index/</loc></url>
 <url><loc>https://ss-sphere.com/gcc/</loc></url>
 <url><loc>https://ss-sphere.com/adviser/</loc></url>
 <url><loc>https://ss-sphere.com/fieldnotes/renewal/</loc></url>
 <url><loc>https://ss-sphere.com/fieldnotes/savings/</loc></url>
 <url><loc>https://ss-sphere.com/fieldnotes/supplier-risk/</loc></url>
-<url><loc>https://ss-sphere.com/sourcing-studio/</loc></url>
+<url><loc>https://ss-sphere.com/sourcing-studio/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://ss-sphere.com/sourcing-studio/rfp/</loc></url>
 <url><loc>https://ss-sphere.com/sourcing-studio/negotiation/</loc></url>
 <url><loc>https://ss-sphere.com/sourcing-studio/spend-review/</loc></url>
@@ -136,14 +136,14 @@
 <url><loc>https://ss-sphere.com/sourcing-studio/onboarding/</loc></url>
 <url><loc>https://ss-sphere.com/sourcing-studio/renewals/</loc></url>
 <url><loc>https://ss-sphere.com/ar/fieldnotes/</loc></url>
-<url><loc>https://ss-sphere.com/ar/portfolio/</loc></url>
+<url><loc>https://ss-sphere.com/ar/portfolio/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://ss-sphere.com/ar/procurement-index/</loc></url>
 <url><loc>https://ss-sphere.com/ar/gcc/</loc></url>
 <url><loc>https://ss-sphere.com/ar/adviser/</loc></url>
 <url><loc>https://ss-sphere.com/ar/fieldnotes/renewal/</loc></url>
 <url><loc>https://ss-sphere.com/ar/fieldnotes/savings/</loc></url>
 <url><loc>https://ss-sphere.com/ar/fieldnotes/supplier-risk/</loc></url>
-<url><loc>https://ss-sphere.com/ar/sourcing-studio/</loc></url>
+<url><loc>https://ss-sphere.com/ar/sourcing-studio/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://ss-sphere.com/ar/sourcing-studio/rfp/</loc></url>
 <url><loc>https://ss-sphere.com/ar/sourcing-studio/negotiation/</loc></url>
 <url><loc>https://ss-sphere.com/ar/sourcing-studio/spend-review/</loc></url>
@@ -157,7 +157,7 @@
 <url><loc>https://ss-sphere.com/compare-software/ai-procurement-tools/</loc></url>
 <url><loc>https://ss-sphere.com/compare-software/procurement-erp-systems/</loc></url>
 <url><loc>https://ss-sphere.com/compare-software/penny-sirion-sap/</loc></url>
-<url><loc>https://ss-sphere.com/research/</loc></url>
+<url><loc>https://ss-sphere.com/research/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://ss-sphere.com/research/saudi-equipment-rental-benchmark/</loc></url>
 <url><loc>https://ss-sphere.com/research/chatgpt-claude-procurement/</loc></url>
 <url><loc>https://ss-sphere.com/research/aramco-iktva-supplier-base/</loc></url>
@@ -182,7 +182,7 @@
 <url><loc>https://ss-sphere.com/ar/compare-software/ai-procurement-tools/</loc></url>
 <url><loc>https://ss-sphere.com/ar/compare-software/procurement-erp-systems/</loc></url>
 <url><loc>https://ss-sphere.com/ar/compare-software/penny-sirion-sap/</loc></url>
-<url><loc>https://ss-sphere.com/ar/research/</loc></url>
+<url><loc>https://ss-sphere.com/ar/research/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://ss-sphere.com/ar/research/saudi-equipment-rental-benchmark/</loc></url>
 <url><loc>https://ss-sphere.com/ar/research/chatgpt-claude-procurement/</loc></url>
 <url><loc>https://ss-sphere.com/ar/research/aramco-iktva-supplier-base/</loc></url>
@@ -228,4 +228,6 @@
 <url><loc>https://ss-sphere.com/ja/about/</loc></url>
 <url><loc>https://ss-sphere.com/ja/compare/</loc></url>
 <url><loc>https://ss-sphere.com/ja/field-guide/</loc></url>
+<url><loc>https://ss-sphere.com/strategic-sourcing/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://ss-sphere.com/ar/strategic-sourcing/</loc><lastmod>2026-12-30</lastmod></url>
 </urlset>
