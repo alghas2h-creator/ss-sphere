@@ -1,0 +1,28 @@
+#ss-measure{font:400 15px/1.5 var(--sans,Arial,sans-serif);text-align:start;background:#082e41;color:#fff;clear:both;isolation:isolate}
+#ss-measure *,#ss-measure *::before{box-sizing:border-box}
+#ss-measure [hidden],#ss-measure[hidden]{display:none!important}
+#ss-measure [data-ss-panel]{position:fixed;z-index:998;inset:auto 14px max(12px,env(safe-area-inset-bottom)) auto;background:#fff;border:1px solid #bbd6d2;box-shadow:0 5px 30px #092e4130;border-radius:18px;width:min(425px,calc(100% - 28px));color:#112f42;padding:17px 19px;max-height:70vh;overflow:auto;text-align:start}
+#ss-measure:lang(ar) [data-ss-panel]{inset-inline-end:14px;inset-inline-start:auto}
+#ss-measure [data-ss-panel]:focus{outline:2px solid #17706a;outline-offset:2px}
+#ss-measure p{margin:0!important;font:inherit!important;line-height:1.55!important;max-width:none;color:#244457;text-align:start}
+#ss-measure [data-ss-panel] a,#ss-measure [data-ss-panel] a:hover{color:#006453;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+#ss-measure .ss-choices{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+#ss-measure button,button.ss-privacy-choice{font:700 15px/1.4 var(--sans,Arial,sans-serif);appearance:none;letter-spacing:0;text-transform:none;min-height:44px;min-width:0;padding:9px 14px;border-radius:11px;border:1px solid #116e62;cursor:pointer;color:#006353;background:#f4faf8;flex:1 1 105px;white-space:normal;display:inline-flex;align-items:center;justify-content:center}
+#ss-measure button:hover,button.ss-privacy-choice:hover{color:white;background:#006556}
+#ss-measure .ss-prefs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;padding:2px 10px 8px;border-top:1px solid #ffffff2b}
+#ss-measure .ss-prefs button{border:0;min-height:44px;background:none;color:#fff;text-decoration:underline;text-underline-offset:3px;flex:0 1 auto;padding:6px}
+#ss-measure .ss-prefs button:hover{color:#cef59f}
+#ss-measure [data-ss-status]{font-size:14px;color:#d1f2ee}
+#ss-measure .ss-prefs button:focus-visible{outline:3px solid #baf7a3;outline-offset:2px}
+#ss-measure [data-ss-panel] :focus-visible,button.ss-privacy-choice:focus-visible{outline:3px solid #105198;outline-offset:2px}
+#ss-measure:lang(ar){line-height:1.8}
+#ss-measure:lang(ar) p{line-height:1.75!important}
+#ss-measure:has([data-ss-panel]:not([hidden])){padding-bottom:205px}
+@media(max-width:480px){
+#ss-measure [data-ss-panel]{inset-inline:8px!important;width:auto;bottom:max(8px,env(safe-area-inset-bottom));padding:12px 14px;border-radius:15px;max-height:55vh}
+#ss-measure p{font-size:14px!important}
+#ss-measure button{font-size:14px;padding:9px 8px}
+#ss-measure .ss-choices{margin-top:9px}
+#ss-measure:has([data-ss-panel]:not([hidden])){padding-bottom:235px}
+}
+@media print{#ss-measure,button.ss-privacy-choice{display:none!important}}
