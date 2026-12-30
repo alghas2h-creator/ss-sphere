@@ -1,0 +1,69 @@
+/* Scope all calculator UI here so the rest of the site stays untouched. */
+.c13{--c13-line:#cedce5;--c13-pad:clamp(1rem,2.4vw,2rem);--c13-dark:#081e40;--c13-green:#006455;--c13-red:#952415;color:var(--c13-dark);padding-block:clamp(1.5rem,4.2vw,3.35rem) clamp(2.5rem,7vw,6rem);font-variant-numeric:tabular-nums}
+.c13 :is(button,input,select,label){font-size:1rem}
+.c13 a{color:#0b4ca2;font-weight:700;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.23em}
+.c13 a:hover{text-decoration-thickness:2px}
+.c13 :is(p,h1,h2,h3,dl,dd,dt){margin:0}
+.c13 :is(h1,h2,h3){color:var(--c13-dark);line-height:1.2}
+:lang(ar) .c13 :is(h1,h2,h3){line-height:1.55}
+.c13-heading{display:grid;grid-template-columns:1.15fr 1fr;gap:1.4rem;align-items:end}
+.c13-heading h1{font-size:clamp(2rem,3.45vw,3.55rem);margin-top:.55rem}
+.c13-heading a{font-size:1rem}
+.c13-heading p{color:#36526c;max-width:54ch;font-size:1rem}
+.c13-picker{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem 1.35rem;padding-block:1.1rem;margin-block:1.8rem;border-block:1px solid var(--c13-line);scroll-margin-block-start:calc(var(--head6,6rem) + .6rem)}
+.c13-picker label{font-weight:700}
+.c13-picker select{min-width:0;max-width:100%;width:min(100%,29rem);border-color:#607790;margin:0;color:var(--c13-dark);font-weight:700}
+.c13-case{scroll-margin-block-start:calc(var(--head6,6rem) + 1rem)}
+.c13-case h2{font-size:clamp(1.65rem,2.5vw,2.45rem)}
+.c13-case .c13-question{font-size:clamp(1.16rem,1.6vw,1.45rem);font-weight:700;margin-block:.6rem .25rem;color:var(--c13-green)}
+.c13-case .c13-guide{max-width:87ch;font-size:1rem;color:#38536a}
+.c13-layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(1.4rem,3vw,3.6rem);align-items:start;margin-block:1.35rem 1.6rem}
+.c13-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem 1.15rem;align-items:start}
+.c13-field{display:grid;align-content:start;grid-row:span 2;grid-template-rows:subgrid;row-gap:.38rem}
+.c13-field:has(.c13-error:not([hidden])){grid-template-rows:auto auto auto}
+.c13-field label{align-self:end;font-weight:700;line-height:1.45}
+.c13-field input{margin:0;align-self:start;border:1px solid #617b92;min-height:3rem;color:var(--c13-dark);background:#fff;border-radius:.42rem;font-variant-numeric:tabular-nums;scroll-margin-block-start:calc(var(--head6,6rem) + 4rem)}
+[dir=rtl] .c13-field input{text-align:right}
+.c13-field input[aria-invalid=true]{border:2px solid var(--c13-red)}
+.c13-error{color:var(--c13-red);font-size:.915rem;font-weight:700}
+.c13-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;margin-top:1.4rem}
+.c13 button{border:1px solid var(--c13-green);color:white;background:var(--c13-green);font-weight:700;cursor:pointer;line-height:1.45;padding:.79rem 1.25rem;min-height:46px;border-radius:.45rem;transition:background-color .15s ease,color .15s ease}
+.c13 button:hover{background:var(--c13-dark)}
+.c13 [data-reset]{background:transparent;border-color:transparent;color:#0b4ca2;padding-inline:.3rem;text-decoration:underline;text-underline-offset:.2em}
+.c13 [data-reset]:hover{background:transparent;color:var(--c13-green)}
+.c13-result{border-radius:1rem;background:var(--c13-dark);border:1px solid var(--c13-dark);padding:var(--c13-pad);color:#fff}
+.c13-result h3{color:#b8e67a;font-size:1rem;letter-spacing:.02em;scroll-margin-block-start:calc(var(--head6,6rem) + 2rem)}
+.c13-result h3:focus{outline:2px solid #b8e67a;outline-offset:.3rem}
+.c13-numbers{margin-block:.5rem 1rem}
+.c13-numbers dl>div{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:.15rem .8rem;font-size:1rem;padding-block:.48rem;border-bottom:1px solid #315174}
+.c13-numbers dl>div:first-child{display:block;padding-block:0 .85rem}
+.c13-numbers dt{color:#d2e7f5}
+.c13-numbers dd{font-weight:700;color:white;overflow-wrap:anywhere;min-width:0}
+.c13-numbers dl>div:first-child dd{font-size:clamp(1.4rem,2.1vw,2.2rem);line-height:1.5}
+.c13-numbers p,.c13-status{font-size:1rem;margin-top:.8rem;color:#fff}
+.c13-result [data-export]{max-width:100%;background:#fff;color:var(--c13-dark);border-color:white}
+.c13-result [data-export]:enabled:hover{background:#dff1f8}
+.c13-result [data-export]:disabled{background:#c6d3df;color:#3e546e;border-color:#c6d3df;cursor:default}
+.c13-result [data-export]:focus-visible{outline-color:#b8e67a;box-shadow:none}
+.c13-status:empty{display:none}
+.c13-method{padding:1.35rem var(--c13-pad);background:#f1f7f8;border-inline-start:4px solid var(--c13-green)}
+.c13-method h3{font-size:1.15rem}
+.c13-method p{max-width:94ch;margin-block-start:.5rem;font-size:1rem}
+.c13-method .c13-limit{color:#36526c}
+.c13-method .c13-refs{margin-block-start:1rem;font-size:.95rem}
+.c13-refs a{display:inline-block;padding-block:.3rem;max-width:100%}
+.c13-tail{display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:center;justify-content:space-between;margin-top:2rem}
+.c13-tail p{font-weight:700;color:var(--c13-dark);font-size:1.08rem}
+@media(max-width:52em){.c13-heading,.c13-layout{grid-template-columns:1fr;gap:1.1rem}.c13-heading p{max-width:unset}.c13-picker select{width:100%}.c13-picker{margin-block:1.25rem}}
+@media(max-width:34em){.c13-fields{grid-template-columns:1fr;gap:.8rem}.c13-field{grid-template-rows:auto;grid-row:auto}.c13-actions{margin-top:1rem}.c13-layout{margin-top:1rem}.c13-result [data-export]{width:100%}.c13-picker select{padding-inline-start:.5rem}.c13 button{padding-inline:.9rem}.c13 [data-reset]{padding-inline:.15rem}}
+@media(prefers-reduced-motion:reduce){.c13 button{transition:none}}
+@media print{.c13-picker,.c13-actions,.c13-result [data-export],.c13-status,.c13-tail{display:none!important}.c13-layout,.c13-heading{display:block}.c13-result,.c13-method{page-break-inside:avoid;background:none;margin-block-start:1rem;padding:.7rem}.c13-result *{color:black!important}.c13 input{padding:.25rem;min-height:0}.c13-case{margin-top:1rem}}
+
+.c13-slot{display:contents}
+@media screen and (scripting:enabled) {
+  /* Size the row from the real chooser even while its controls are hidden. */
+  .c13-slot:has(.c13-static){display:grid;grid-template-columns:minmax(0,1fr)}
+  .c13-slot>*{grid-area:1/1}
+}
+.c13 .c13-static{align-self:center;padding:.7rem 1rem;margin-block:.9rem;line-height:1.65;background:#e7f6f2;color:#103447;border-inline-start:4px solid #00635b}
+.c13-case input[readonly]{background:#f2f5f5;color:#254552;cursor:default}

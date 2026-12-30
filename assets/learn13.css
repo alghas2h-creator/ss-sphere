@@ -1,0 +1,144 @@
+/* Procurement practice. Keep the reading order identical in both directions. */
+#learning13 {
+  --llime:#c4ec67;
+  --ldeep:#081e40;
+  --lgreen:#006453;
+  --lwash:#f0f7f6;
+  --lspace:clamp(2.8rem,5vw,5.1rem);
+  color:var(--ldeep);
+  text-align:start;
+}
+#learning13 :is(section, [tabindex], button, summary, a),
+#learning13 {scroll-margin-block-start:.6rem}
+#learning13 :is(h1,h2,h3,button,summary){font-family:inherit;font-weight:700;color:inherit}
+#learning13 h1 {font-size:clamp(2.1rem,4.5vw,4.35rem);line-height:1.07;letter-spacing:-.045em}
+#learning13 h2 {font-size:clamp(1.8rem,3.25vw,3.1rem);line-height:1.1;letter-spacing:-.035em}
+#learning13 h3 {font-size:clamp(1.38rem,2.1vw,2rem);line-height:1.22}
+#learning13:lang(ar) :is(h1,h2,h3){letter-spacing:normal;line-height:1.55}
+#learning13 :is(p,article){max-width:68ch}
+#learning13 .llabel{font-size:.86rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--lgreen);margin-bottom:.85rem}
+#learning13:lang(ar) .llabel {font-size:1rem;letter-spacing:normal}
+#learning13 .lhero{background:radial-gradient(ellipse at 95% 120%,#005b63,transparent 58%),var(--ldeep);color:#fff}
+#learning13:lang(ar) .lhero{background:radial-gradient(ellipse at 5% 120%,#005b63,transparent 58%),var(--ldeep)}
+#learning13 .lheadline {display:grid;grid-template-columns:1.5fr 1fr;align-items:center;gap:clamp(1.5rem,6vw,7rem);padding-block:clamp(3.4rem,7vw,7.4rem)}
+#learning13 .lhero p {color:#daebf3;font-size:clamp(1.06rem,1.55vw,1.29rem);max-width:52ch}
+#learning13 .lhero .llabel{color:var(--llime);font-size:.9rem}
+#learning13 .lmanifest{margin:0;padding-inline-start:clamp(1.5rem,4vw,5rem);border-inline-start:1px solid #ffffff4d}
+#learning13 .lmanifest figcaption{font-weight:700;font-size:1.2rem}
+#learning13 .lline {display:flex;align-items:baseline;justify-content:space-between;gap:.8rem;margin-block:1.4rem .8rem}
+#learning13 .lline strong{font-size:clamp(2rem,3.8vw,3.5rem);letter-spacing:-.025em;line-height:1.15;font-variant-numeric:tabular-nums}
+#learning13 .lline span{color:#deecfb}
+#learning13 .lstripe{
+  height:clamp(1.2rem,2vw,2.5rem);
+  --lsegment:calc(100% / 12);
+  background:linear-gradient(to right,var(--lfill) var(--lqty),#ffffff23 var(--lqty));
+  mask-image:repeating-linear-gradient(to right,#000 0 calc(var(--lsegment) - 4px),transparent calc(var(--lsegment) - 4px) var(--lsegment));
+}
+#learning13 .lurgent{--lqty:25%;--lfill:var(--llime)}
+#learning13 .lnormal{--lqty:75%;--lfill:#6ee6dd}
+#learning13:lang(ar) .lstripe{transform:scaleX(-1)}
+#learning13 .llegend{margin-top:1.6rem;color:#d7eeef;font-size:.95rem}
+#learning13 .lbuttons {display:flex;flex-wrap:wrap;gap:1rem;margin-top:1.8rem}
+#learning13 .lgoto {display:inline-flex;min-height:2.85rem;align-items:center;color:var(--lgreen);text-decoration:underline;text-underline-offset:4px;font-weight:700;line-height:1.5}
+#learning13 .lgoto:hover{text-decoration-thickness:2px}
+#learning13 :is(button,.lbuttons a){
+  display:inline-flex;align-items:center;justify-content:center;min-height:3rem;
+  padding:.7rem 1.15rem;border:1px solid var(--lgreen);border-radius:2rem;
+  text-align:center;line-height:1.45;text-decoration:none;background:#fff;color:var(--lgreen);
+  font-size:1rem;
+}
+#learning13 :is(button:enabled,.lbuttons a):hover,
+#learning13 .lend .lbuttons a:first-child {color:#fff;background:var(--lgreen)}
+#learning13 .lend .lbuttons a:first-child:hover{background:var(--ldeep)}
+#learning13 .lhero .lbuttons a{background:transparent;color:#fff;border-color:#bcd0db}
+#learning13 .lhero .lbuttons a:first-child{background:var(--llime);border-color:var(--llime);color:var(--ldeep)}
+#learning13 .lhero .lbuttons a:hover{background:#fff;color:var(--ldeep)}
+#learning13 .lmenu {display:flex;align-items:center;gap:0 1.5rem;flex-wrap:wrap;padding-block:.95rem;border-bottom:1px solid var(--line)}
+#learning13 .lmenu a{font-size:1rem;text-decoration:none}
+#learning13 .lmenu a:hover{text-decoration:underline}
+#learning13 .lblock {padding-block:var(--lspace)}
+#learning13 .lprocess{display:grid;grid-template-columns:minmax(15rem,1fr) 2.05fr;gap:clamp(1rem,4vw,4.5rem);margin-top:2rem}
+#learning13 .lprocess ol{padding:0;list-style:none;margin:0}
+#learning13 .lprocess li{position:relative}
+#learning13 .lprocess li:not(:last-child)::after{content:'';position:absolute;inset-inline-start:1.08rem;top:55%;width:2px;height:100%;background:#aed3ca;pointer-events:none}
+#learning13 .lprocess nav a{display:flex;gap:.85rem;align-items:center;padding-block:.45rem;line-height:1.35;font-weight:700}
+#learning13 .lprocess nav bdi{position:relative;z-index:1;display:grid;place-items:center;border-radius:50%;width:2.25rem;flex:none;aspect-ratio:1;background:white;color:var(--lgreen);border:1px solid #789c95}
+#learning13 .lprocess nav a[aria-current]{color:var(--lgreen);text-decoration:underline;text-underline-offset:4px}
+#learning13 .lprocess nav a[aria-current] bdi{background:var(--lgreen);border-color:var(--lgreen);color:#fff}
+#learning13 .lprocess nav a:not([aria-current]):hover bdi{background:#d3e7e1}
+#learning13 .lpanels {background:var(--lwash);border-top:4px solid var(--lgreen);display:flex;flex-direction:column;justify-content:space-between;padding:clamp(1.25rem,3vw,3rem)}
+#learning13 .lpanels article:not([hidden]) + article:not([hidden]){padding-top:1.5rem;border-top:1px solid var(--line);margin-top:1.5rem}
+#learning13 .lnote{border-inline-start:3px solid #6a9606;padding-inline-start:1rem;margin-block:1.6rem .6rem}
+#learning13 .lnote strong{display:block;color:var(--ldeep)}
+#learning13 .lswitch{display:flex;align-items:center;justify-content:space-between;gap:.75rem;flex-wrap:wrap;margin-top:1.35rem}
+#learning13 .lswitch button:disabled{cursor:default;opacity:1;color:#50647a;border-color:#a5b2be;background:transparent}
+#learning13 .lplay {padding:clamp(1.15rem,4.1vw,4.25rem);background:#f2f6fa;color:var(--ldeep);border-top:4px solid var(--ldeep);margin-bottom:var(--lspace)}
+#learning13 .lquotes {display:grid;grid-template-columns:1fr 1fr;margin-block:2rem;gap:2rem}
+#learning13 .lquotes div{padding-top:1rem;border-top:1px solid #9cbbcc}
+#learning13 .lquotes strong{display:block;font-size:clamp(1.7rem,3vw,2.6rem);line-height:1.4;margin:.3rem 0;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+#learning13 .lround {padding-block:1.5rem;border-block:1px solid #afc5cf}
+#learning13 .lchoices {display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.25rem}
+#learning13 .lchoices button{text-align:start;height:auto;flex:1 1 13rem;justify-content:start;border-radius:.65rem;padding:1rem}
+#learning13 #lfinal .lchoices {max-width:38rem}
+#learning13 .lmath{display:block;color:var(--lgreen);font-weight:700;font-size:clamp(1.05rem,2.1vw,1.6rem);margin-top:.75rem;text-align:start}
+#learning13:lang(ar) .lmath{text-align:right}
+#learning13 .lround :is(div,p) {margin-top:1rem}
+#learning13 #loutcome, #learning13 #lrevision{padding:1.25rem 0 0;border-top:1px solid #afc5cf}
+#learning13 .lround button:is([data-again],[data-revise]){margin-top:1rem}
+#learning13 .lround [data-again]{border:0;background:transparent;text-decoration:underline;text-underline-offset:4px}
+#learning13 #lfreight{padding:clamp(1rem,2vw,2rem);margin-top:1.4rem;border-inline-start:3px solid var(--lgreen);background:white}
+#learning13 #lfreight label{display:block;font-weight:700;margin-top:1.5rem}
+#learning13 .lquantity, #learning13 .lpresets{display:flex;align-items:center;flex-wrap:wrap;gap:.7rem 1rem}
+#learning13 .lquantity strong{font-size:1.65rem}
+#learning13 #lurgent{width:100%;margin:0;min-height:3rem;accent-color:var(--lgreen);cursor:pointer;padding:0}
+#learning13 .lpresets button{font-size:.97rem;padding:.6rem 1rem}
+#learning13 .lanswer{margin-top:1.3rem;border-top:1px solid #b7ccd9}
+#learning13 .lanswer p{font-weight:700;margin-top:.5rem}
+#learning13 .lchapter {display:grid;grid-template-columns:1fr 1.65fr;gap:clamp(2rem,6vw,7rem);padding-block:var(--lspace);border-top:1px solid var(--line)}
+#learning13 .lchapter h2 {font-size:clamp(1.75rem,2.75vw,2.65rem)}
+#learning13 .lfold{border-bottom:1px solid #b7ccd9}
+#learning13 .lfold summary {min-height:3.3rem;display:flex;align-items:center;justify-content:space-between;gap:.9rem;padding-block:1rem;list-style:none;line-height:1.5;cursor:pointer;font-size:clamp(1.1rem,1.48vw,1.34rem)}
+#learning13 .lfold summary::-webkit-details-marker{display:none}
+#learning13 .lfold summary::after{content:"";background:linear-gradient(var(--lgreen) 0 0) center / 100% 2px no-repeat,linear-gradient(var(--lgreen) 0 0) center / 2px 100% no-repeat;width:1.05rem;height:1.05rem;flex:none}
+#learning13 .lfold[open] summary::after{background-size:100% 2px,0}
+#learning13 .lfold[open] summary, #learning13 .lfold summary:hover{color:var(--lgreen)}
+#learning13 .lfoldbody {padding-block:.15rem 1.5rem}
+#learning13 .lfoldbody strong{color:var(--ldeep)}
+#learning13 .lfoldbody .lgoto{margin-top:.4rem}
+#learning13 .lfolds > a {margin-top:1.2rem}
+#learning13 .lcopyline{display:flex;align-items:center;flex-wrap:wrap;gap:1rem;margin-top:1.1rem}
+#learning13 .lcopyline span{font-size:.98rem;color:var(--lgreen);font-weight:700}
+#learning13 .lend {border-top:1px solid var(--line);padding-block:var(--lspace)}
+#learning13 :focus-visible {outline:3px solid #9f4600;outline-offset:4px;box-shadow:0 0 0 4px #fff}
+@media(max-width:53rem){
+  #learning13 .lheadline {grid-template-columns:1fr;gap:2rem;padding-block:2.5rem}
+  #learning13 .lmanifest {border-inline:0;border-top:1px solid #ffffff47;padding:1.4rem 0 0}
+  #learning13 .lline{margin-block:.9rem .5rem}
+  #learning13 .llegend{margin-top:1rem}
+  #learning13 .lprocess, #learning13 .lchapter{grid-template-columns:1fr;gap:1rem}
+  #learning13 .lprocess ol{display:grid;grid-template-columns:1fr 1fr;gap:.3rem 1rem}
+  #learning13 .lprocess li::after{display:none}
+  #learning13 .lprocess nav a{font-size:1rem;gap:.6rem}
+  #learning13 .lmenu{gap:0 1rem}
+  #learning13 .lswitch span {display:none}
+  #learning13 .lswitch button{padding:.6rem .85rem;flex:1 1 7rem;font-size:.96rem}
+}
+@media(max-width:34rem){
+  #learning13 .lbuttons{display:grid;gap:.8rem}
+  #learning13 .lchoices button{flex-basis:100%}
+  #learning13 .lquotes {grid-template-columns:1fr;gap:1rem;margin-block:1.5rem}
+  #learning13 .lprocess ol{gap:.35rem}
+  #learning13 .lprocess nav a{font-size:.95rem;gap:.4rem;min-height:3rem}
+  #learning13 .lprocess nav bdi{width:1.75rem}
+}
+@media(prefers-reduced-motion:no-preference){
+  #learning13 :is(a,button){transition:color .16s ease,background-color .16s ease}
+}
+@media print {
+  #learning13 .lhero{background:#fff}
+  #learning13 .lhero :is(h1,p,figure,span,div){color:#111}
+  #learning13 :is(.lmenu,button,.lbuttons,.lprocess nav,.lswitch){display:none!important}
+  #learning13 :is(.lprocess,.lchapter){display:block}
+  #learning13 .lpanels article[hidden]{display:block!important}
+  #learning13 :is(article,.lfold){break-inside:avoid}
+}

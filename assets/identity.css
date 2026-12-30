@@ -1,0 +1,51 @@
+/* SS Sphere logo kit v2. Full-color vector wordmarks and vector browser icon. */
+@font-face{font-family:'DM Sans';src:url(identity/DM-Sans-Regular.woff2) format('woff2');font-display:swap;font-weight:400}
+@font-face{font-family:'DM Sans';src:url(identity/DM-Sans-Bold.woff2) format('woff2');font-display:swap;font-weight:700}
+@font-face{font-family:'Noto Sans Arabic';src:url(identity/Noto-Sans-Arabic-Regular.woff2) format('woff2');font-display:swap;font-weight:400}
+@font-face{font-family:'Noto Sans Arabic';src:url(identity/Noto-Sans-Arabic-Bold.woff2) format('woff2');font-display:swap;font-weight:700}
+:root{--navy:#081E40;--ink:#092957;--teal:#006B59;--blue:#0B4CA2;--muted:#506580;--mist:#F4F8FA;--lime:#82B40F;--cyan:#1099CF;--line:#D8E2E8;--focus:#0B4CA2;--accent:var(--teal);--mint:var(--lime);--deep:var(--ink);--night:var(--navy);--copy:#304965;--soft:var(--mist);--sans:'DM Sans','Noto Sans Arabic',Arial,sans-serif;--serif:var(--sans);--gap:24px;--block:96px;--g:48px}
+html:lang(ar){--sans:'Noto Sans Arabic','DM Sans',Arial,sans-serif}
+body,html body :is(h1,h2,h3,h4,button,input,textarea,select,summary),body .story8{font-family:var(--sans)}
+html body :is(h1,h2,h3,h4){font-weight:700}
+body :lang(ar){letter-spacing:normal!important}
+body .textlink{color:var(--blue)}
+footer .textlink{color:#fff}
+body .wrap{width:min(1200px,100% - 2 * var(--gutter))}
+body[data-page=""] main{margin-top:0}
+body[data-page=""]>header,body[data-page=""]:not(.scrolled6)>header,body[data-page=""].scrolled6>header,body>footer{background:var(--navy)}
+body .navrow .brand,body .footrow .brand{width:216px;max-width:none;flex:none;display:flex;align-items:center;align-self:center}
+body .mark8,body .mark8 img{display:block;width:100%;height:auto;object-fit:contain}
+body .footrow .brand{padding-block:1rem}
+body .navrow{min-height:6rem}
+:root{--head6:6rem}
+body .btn:not(.outline,.ghost6,.mint6),body .navrow .actions .btn.small{background:var(--teal);border:1px solid transparent;color:white;border-radius:8px}
+body .btn:not(.outline):hover,body .navrow .actions .btn.small:hover{background:var(--ink);color:white}
+body[data-page=""] .navrow .actions .btn.small{background:transparent;color:white;border:1px solid #ffffff9c}
+body[data-page=""] .navrow .actions .btn.small:hover{background:white;color:var(--ink)}
+body .btn.outline{border-radius:8px}
+body #nav .drop6>div{border-radius:10px}
+body[data-page=""] #nav .drop6>div :is(a,a:hover,svg){color:var(--ink)}
+body .navrow .actions #saved-total{background:var(--ink);color:white}
+body[data-page=""] .navrow .actions #saved-total{background:white;color:var(--ink)}
+body>footer a,body>footer p{color:#fff}
+body>footer a:hover{color:var(--lime)}
+body[data-page=""] .navrow :is(a,button,summary):focus-visible,body>footer a:focus-visible{outline-color:white}
+body[data-page=""] #nav .drop6>div a:focus-visible{outline-color:var(--blue)}
+@media(min-width:66.01em){body #nav{gap:clamp(1rem,2vw,2rem)}}
+@media(max-width:75em){body .navrow .brand{width:180px}}
+@media(max-width:66em){:root{--head6:5.375rem}body .navrow{min-height:var(--head6)}body[data-page=""] #nav.show :is(a,summary):focus-visible{outline-color:var(--blue)}}
+@media(max-width:32em){body .navrow .brand{width:min(180px,calc(100vw - 226px))}body .navrow .actions{gap:0}body .navrow .actions .language{padding-inline:.25rem;margin-inline-start:0}body .navrow .actions .language:before{display:none}body .navrow{gap:4px}}
+@media(max-width:359px){body .navrow .brand,body .footrow .brand{width:48px}body .mark8 img{aspect-ratio:1}}
+@media(max-width:24em){body .navrow .actions :is(#saved-open,#find-open,.menu){width:2.1rem}body .navrow .actions .language{font-size:.875rem}}
+@media print{body>header{display:none}.story8 .scene{display:none}}
+@media(min-width:360px) and (max-width:32em){body .navrow .brand{width:180px}body .navrow .actions :is(#find-open,#saved-open,.menu){width:2.25rem;min-height:44px}body .navrow{padding:0}body .navrow .actions .language{font-size:.875rem;padding-inline:.1rem}}
+@media(min-width:360px) and (max-width:26em){body .navrow{width:calc(100% - 26px)}body .navrow .brand{width:180px}body .navrow .actions{margin-inline-end:-4px}body .navrow .actions .menu{margin-inline-start:0}body .navrow .actions .language{min-width:0;margin-inline-start:0;font-size:.875rem}}
+#nav #saved-open{padding:10px 0;min-height:46px;position:relative;display:flex;align-items:center;gap:8px;width:100%;color:var(--ink);font-weight:700;font-size:1rem;cursor:pointer}
+#nav #saved-open[hidden]{display:none}
+#nav #saved-open::after{content:attr(title)}
+#nav #saved-total{position:static;min-width:auto;background:none;color:inherit}
+@media(max-width:22.4em){body .navrow .actions :is(#saved-open,#find-open,.menu){width:2.5rem}}
+
+.rr-item p.rr-match{font-size:.875rem;color:var(--muted);line-height:1.55}
+.rr-grid .rr-item .rr-actions .rr-open{background:var(--teal);color:white}
+body:has(.rr) header .navrow .btn{background:var(--teal)}

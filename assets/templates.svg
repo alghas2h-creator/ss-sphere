@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" width="240" height="180" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<radialGradient id="shadow"><stop stop-color="#06376b" stop-opacity=".34"/><stop offset=".58" stop-color="#075c94" stop-opacity=".14"/><stop offset="1" stop-color="#1964af" stop-opacity="0"/></radialGradient>
+<linearGradient id="dark" x1="0" y1="0" x2=".8" y2="1"><stop offset="0.00" stop-color="#0768b7"/><stop offset="0.50" stop-color="#003571"/><stop offset="1.00" stop-color="#041e58"/></linearGradient>
+<linearGradient id="azure" x1="0" y1="0" x2=".8" y2="1"><stop offset="0.00" stop-color="#42d3f1"/><stop offset="0.50" stop-color="#008ace"/><stop offset="1.00" stop-color="#07499a"/></linearGradient>
+<linearGradient id="top" x1="0" y1="0" x2=".8" y2="1"><stop offset="0.00" stop-color="#c5ffff"/><stop offset="0.50" stop-color="#7ae9fb"/><stop offset="1.00" stop-color="#2fc6f2"/></linearGradient>
+<linearGradient id="paper" x1="0" y1="0" x2=".8" y2="1"><stop offset="0.00" stop-color="#ffffff"/><stop offset="0.33" stop-color="#f3fdff"/><stop offset="0.67" stop-color="#ccffff"/><stop offset="1.00" stop-color="#b1ddff"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2=".8" y2="1"><stop offset="0.00" stop-color="#feffff"/><stop offset="0.50" stop-color="#b7eafa"/><stop offset="1.00" stop-color="#77bbef"/></linearGradient>
+<linearGradient id="green" x1="0" y1="0" x2=".8" y2="1"><stop offset="0.00" stop-color="#eeff9d"/><stop offset="0.50" stop-color="#acef32"/><stop offset="1.00" stop-color="#80dc21"/></linearGradient>
+<linearGradient id="teal" x1="0" y1="0" x2=".8" y2="1"><stop offset="0.00" stop-color="#79fcf8"/><stop offset="0.50" stop-color="#09d0c6"/><stop offset="1.00" stop-color="#0097a8"/></linearGradient>
+<linearGradient id="blue" x1="0" y1="0" x2=".8" y2="1"><stop offset="0.00" stop-color="#478efc"/><stop offset="0.50" stop-color="#1069d5"/><stop offset="1.00" stop-color="#12358e"/></linearGradient>
+</defs>
+<ellipse cx="124" cy="143" rx="113" ry="29" fill="url(#shadow)"/>
+<!-- Binder and sheet edges -->
+<path d="M29 111v9q0 3 5 5l84 37q7 3 14-2l74-53q3-2 3-6v-9" fill="url(#dark)"/>
+<path d="M31 108 103 56q6-4 13-1l89 36q8 4 1 9l-76 54q-6 4-13 1l-84-37q-9-4-2-10Z" fill="url(#azure)"/>
+<path d="M35 99v8q0 3 4 5l80 36q6 3 12-1l70-51q3-2 3-4v-8" fill="url(#edge)"/>
+<path d="m38 96 67-48q5-4 11-1l85 34q6 3 0 8l-70 51q-6 4-12 1l-80-35q-8-4-1-10Z" fill="url(#paper)"/>
+<path d="m45 100 76 33q4 2 9-1l66-48" stroke="#87c4ec" stroke-width="3"/>
+<path d="M30 86v7q0 3 5 5l82 36q6 3 13-1l72-51q4-3 4-5v-7" fill="url(#azure)"/>
+<path d="m33 82 72-51q6-4 12-1l85 35q8 4 1 9l-73 51q-7 5-13 2L34 91q-8-4-1-9Z" fill="url(#top)" stroke="#def9ff"/>
+<path d="M37 72v6q0 3 5 5l74 33q7 3 14-2l67-46q4-3 4-6v-6" fill="url(#edge)"/>
+<path d="m40 68 67-47q6-4 12-1l78 32q8 4 1 9l-69 48q-6 4-13 1L41 77q-8-4-1-9Z" fill="url(#paper)" stroke="white" stroke-width="2"/>
+<path d="m108 31 25 10-13 9-25-10Z" fill="url(#azure)"/>
+<path d="m92 50 58 24M81 58l39 16M70 66l25 11" stroke="#4ca8d7" stroke-width="4.4"/>
+<path d="m145 49 25 10" stroke="#00bcb1" stroke-width="5"/>
+<!-- Award seal -->
+<path d="M146 114a33 33 0 1 0 65 8l-1-6-64-5Z" fill="#036995"/>
+<circle cx="178" cy="113" r="33" fill="url(#green)" stroke="#e8ffaf" stroke-width="2"/>
+<path d="M162 114l11 11 20-23" stroke="white" stroke-opacity=".75" stroke-width="9"/>
+<path d="M162 113l11 11 20-23" stroke="#005577" stroke-width="7.5"/>
+<path d="M151 111q4-22 25-26" stroke="white" stroke-width="2.7" opacity=".71"/>
+</svg>

@@ -1,0 +1,101 @@
+.library #related-resources{border-radius:1rem;padding:clamp(1rem,2.3vw,1.7rem)}
+.library #related-resources h2{margin-block-end:1rem}
+.library #lib-hits{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:.75rem}
+.library #lib-hits .lib-hit{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:.28rem;width:100%;padding:.9rem 1rem;background:white;border:1px solid #c7e1dc;border-radius:.7rem;text-decoration:none;overflow-wrap:anywhere;color:#093b58;font-weight:600;line-height:1.5}
+.library #lib-hits .lib-hit[hidden]{display:none}
+.library #lib-hits .lib-hit span{color:#086d61;font-size:.85rem;font-weight:500}
+.library #lib-hits .lib-hit:hover,.library #lib-hits .lib-hit:focus-visible{border-color:#087367}
+.library #lib-hits .lib-hit:is(:hover,:focus-visible) bdi{text-decoration:underline;text-underline-offset:.22em}
+.library #lib-more{margin-top:.85rem}
+.library .filters label,.library .filters select,.library .filters input{min-width:0;max-width:100%}
+
+.library #archive-rest{margin-block:1.5rem;border-block:1px solid #b8ced2;padding-block:.3rem}
+.library #archive-rest summary{padding:.9rem .35rem;cursor:pointer;font-weight:650;color:#075e55}
+.library #archive-rest ol{margin:0;padding:0;list-style:none}
+.library #archive-rest li{border-block-start:1px solid #d9e4e6}
+.library #archive-rest a{display:block;color:#133e50;line-height:1.6;padding:.8rem .3rem;overflow-wrap:anywhere}
+.library .catalog-date{font-size:.875rem;color:#385865}
+.library #feedstatus button{margin-inline-start:.75rem;padding:.6rem .9rem;border:1px solid currentColor;background:white;color:#065f55;border-radius:.6rem;cursor:pointer}
+.library :is(input,select,button,a,summary){scroll-margin-block-start:7.5rem}
+.library .shortcuts{gap:.45rem 1.25rem}
+.library .shortcuts a{min-height:44px;max-width:100%;line-height:1.4}
+.library .filters #search{font-size:max(16px,1rem)}
+@media(max-width:47.99em){
+  .library .strip7{display:flex;gap:.12rem 1rem;margin-bottom:.5rem;padding-block:.4rem}
+  .library .strip7 a{font-size:.925rem;min-height:44px;max-width:100%;overflow-wrap:anywhere}
+  .library .shortcuts{font-size:.925rem;gap:.2rem 1rem;margin-block:0 .7rem;padding-block:.5rem}
+  .library .shortcuts a{font-size:inherit}
+  .library .filters{row-gap:.6rem}
+}
+@media(max-width:26em){
+  .library .filters{grid-template-columns:repeat(auto-fit,minmax(min(100%,8.3rem),1fr))}
+}
+
+/* Keep the controls first on narrow screens and the same order for keyboard users. */
+.library .catalog-links {
+  border-block: 1px solid #ccdfe4;
+  margin-block: .75rem 1.25rem;
+  background: white;
+}
+.library .catalog-links summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 48px;
+  padding: .6rem .25rem;
+  gap: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  color: #006353;
+}
+.library .catalog-links summary::-webkit-details-marker {display: none}
+.library .catalog-links summary::after {
+  content: '';
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  width: .55rem;
+  height: .55rem;
+  transform: rotate(45deg);
+  margin-inline: .5rem;
+}
+.library .catalog-links[open] summary::after {transform: rotate(225deg)}
+.library .catalog-links summary:hover {text-decoration: underline;text-underline-offset: .2em}
+.library .catalog-links .sp-cross {width: 100%;margin: 0;padding-block: .5rem}
+.library .catalog-links .strip7 {margin-block: 0;padding-block: .5rem}
+.library .catalog-links .shortcuts {border: 0;margin: 0;padding-block: .5rem}
+.library #searchnote {margin: 0 0 1rem;font-size: .925rem;line-height: 1.6}
+.library #counter {margin-block: 1.1rem;font-size: .95rem;text-transform: none;letter-spacing: normal}
+.library #feedstatus:not([hidden]) {margin-bottom: 1rem}
+.library #feedstatus button {min-height:44px}
+@media screen {
+  .library .filters {margin-block: 1.45rem .9rem}
+  .library .filters label {min-width: 0}
+  .library .filters select {font-size: max(1rem,16px)}
+  .library .filters #clear {min-height: 44px;min-width: 44px}
+}
+@media screen and (max-width: 52em) {
+  .library .filters {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem}
+  .library .filters .find {grid-column: 1/-1}
+  .library .filters #clear {grid-area:auto;justify-self:start}
+  .library .filters label:nth-of-type(2):has(+label[hidden]),
+  .library .filters label:nth-of-type(4) {grid-column:auto}
+  .library .filters :is(input,select) {height:3rem}
+  .library .filters #clear {padding-inline: .4rem}
+  .library .filters:has(label:nth-of-type(4)[hidden]) {grid-template-columns:minmax(0,1fr) auto}
+  .library .filters:has(label:nth-of-type(4)[hidden]) #clear {grid-column:2}
+  .library .filters:has(label:nth-of-type(4)[hidden]) label:nth-of-type(2) {grid-column: 1}
+}
+@media screen and (max-width: 23em) {
+  .library .filters {grid-template-columns:minmax(0,1fr)}
+}
+@media print {.catalog-links {display:none}}
+
+#library-direct{margin-block:0 .8rem;font-size:1rem;line-height:1.75;color:#14344b}
+#library-direct a{display:flex;align-items:center;min-height:44px;width:fit-content;color:#00584e;text-decoration:underline;text-underline-offset:.22em;font-weight:700}
+#archive-rest{scroll-margin-block-start:7rem}
+@media screen and (scripting:enabled) {
+  /* Keep the real filter measurements while the archive link is showing. */
+  .library:has(#library-direct){position:relative}
+  #library-direct{position:absolute;max-inline-size:90%;z-index:1}
+  #library-direct ~ .filters,#library-direct ~ #searchnote{visibility:hidden!important}
+}

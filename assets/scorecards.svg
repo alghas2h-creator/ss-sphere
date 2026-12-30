@@ -1,0 +1,30 @@
+<svg width="480" height="228" viewBox="0 0 480 228" xmlns="http://www.w3.org/2000/svg">
+<rect width="480" height="228" fill="#e9f4f3"/>
+<defs>
+ <pattern id="h" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0V4" stroke="#126661" stroke-width="1.4"/></pattern>
+ <pattern id="d" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r=".9" fill="#679d9b"/></pattern>
+ <g id="n"><circle r="7" fill="#09294d"/><circle r="3.8" fill="#f9c375"/></g>
+</defs>
+<path d="M0 132Q122 78 226 137T480 111V228H0Z" fill="#d5ebe9"/>
+<path d="M0 168Q157 182 280 112T480 82V228H0Z" fill="#c4e4e0" opacity=".65"/>
+<g fill="none" stroke="#6faaa7" stroke-width=".8" opacity=".75"><circle cx="239" cy="130" r="122"/><circle cx="239" cy="130" r="134" stroke-dasharray="2 4"/><path d="M0 198L480 130M0 219L480 151M37 235L480 172M187 235L480 193M0 177L480 109M0 156L480 88"/></g>
+<path d="M18 64H122V122H18ZM385 33H466V93H385Z" fill="url(#d)" opacity=".7"/>
+<path d="M82 155L358 116L414 157L138 196Z" fill="#ebf6f5"/>
+<path d="M82 155L138 196L414 157V163L138 202L82 161Z" fill="#81bbb4"/>
+<path d="M82 155L138 196V202L82 161Z" fill="#126661"/>
+<path fill="#a2d3c6" d="M98 167L136 162L164 181L126 187ZM169 157L207 152L235 171L197 177ZM240 147L278 142L306 161L268 167ZM311 137L349 132L377 151L339 157Z"/>
+<g fill="#126661">
+ <path d="M106 131L142 126L162 140V178L126 183L106 169Z" fill="#67afa4"/>
+ <path d="M177 100L213 95L233 109V168L197 173L177 159Z" fill="#288781"/>
+ <path d="M248 87L284 82L304 96V158L268 163L248 149Z"/>
+ <path d="M319 53L355 48L375 62V148L339 153L319 139Z" fill="#103d5c"/>
+</g>
+<path d="M106 131L126 145V183L106 169ZM177 100L197 114V173L177 159ZM248 87L268 101V163L248 149ZM319 53L339 67V153L319 139Z" fill="#09294d"/>
+<path d="M106 131L142 126L162 140L126 145ZM177 100L213 95L233 109L197 114ZM248 87L284 82L304 96L268 101Z" fill="#98d9c4"/>
+<path d="M319 53L355 48L375 62L339 67Z" fill="#efb762"/>
+<path d="M346 74L368 71V141L346 144Z" fill="url(#h)" opacity=".8"/>
+<path d="M134 106V135M205 75V104M276 62V91M347 28V57" fill="none" stroke="#09294d" stroke-width="1.5" stroke-dasharray="2 4"/>
+<path d="M75 132L205 75L276 62L382 12" fill="none" stroke="#09294d" stroke-width="3.4" stroke-linejoin="round"/>
+<path d="M369 12L383 11L374 23" fill="none" stroke="#09294d" stroke-width="3" stroke-linejoin="round"/>
+<use href="#n" x="134" y="106"/><use href="#n" x="205" y="75"/><use href="#n" x="276" y="62"/><use href="#n" x="347" y="28"/>
+</svg>

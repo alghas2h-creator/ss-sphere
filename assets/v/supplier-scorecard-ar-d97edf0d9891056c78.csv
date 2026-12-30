@@ -1,0 +1,5 @@
+﻿supplier,due,otif,inspected,accepted,breach
+S1,100,98,50,49,1
+S2,100,89,50,49,0
+S3,40,30,20,17,0
+S4,5,5,3,3,0
